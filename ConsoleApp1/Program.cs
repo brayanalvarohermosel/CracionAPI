@@ -87,7 +87,6 @@ namespace HerosAndVillans
 
                 heroes.Remove(h);
 
-                // Reindexar IDs
                 for (int i = 0; i < heroes.Count; i++)
                 {
                     heroes[i].id = i + 1;
